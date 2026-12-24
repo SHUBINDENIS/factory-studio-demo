@@ -1,0 +1,353 @@
+{
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "partition-absent",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": null,
+      "expected": "partition_missing"
+    },
+    {
+      "id": "normal-variation",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 94,
+        "nulls": 3,
+        "mean": 0.54
+      },
+      "expected": "healthy"
+    },
+    {
+      "id": "row-count-boundary",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 60,
+        "nulls": 2,
+        "mean": 0.48
+      },
+      "expected": "healthy"
+    },
+    {
+      "id": "small-partition",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 34,
+        "nulls": 3,
+        "mean": 0.5
+      },
+      "expected": "volume_drop"
+    },
+    {
+      "id": "empty-partition-present",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 0,
+        "nulls": 0,
+        "mean": null
+      },
+      "expected": "volume_drop"
+    },
+    {
+      "id": "volume-before-null-rate",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 45,
+        "nulls": 45,
+        "mean": null
+      },
+      "expected": "volume_drop"
+    },
+    {
+      "id": "many-null-values",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 101,
+        "nulls": 28,
+        "mean": 0.49
+      },
+      "expected": "null_spike"
+    },
+    {
+      "id": "all-null-partition",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 100,
+        "nulls": 100,
+        "mean": null
+      },
+      "expected": "null_spike"
+    },
+    {
+      "id": "mean-shifts-up",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 102,
+        "nulls": 2,
+        "mean": 0.73
+      },
+      "expected": "mean_shift"
+    },
+    {
+      "id": "mean-shifts-down",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 105,
+        "nulls": 2,
+        "mean": 0.28
+      },
+      "expected": "mean_shift"
+    },
+    {
+      "id": "too-short-baseline",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        }
+      ],
+      "current": {
+        "rows": 99,
+        "nulls": 4,
+        "mean": 0.51
+      },
+      "expected": "baseline_insufficient"
+    },
+    {
+      "id": "empty-baseline-days",
+      "baseline": [
+        {
+          "rows": 100,
+          "nulls": 2,
+          "mean": 0.5
+        },
+        {
+          "rows": 0,
+          "nulls": 0,
+          "mean": null
+        }
+      ],
+      "current": {
+        "rows": 101,
+        "nulls": 4,
+        "mean": 0.49
+      },
+      "expected": "baseline_insufficient"
+    }
+  ]
+}
